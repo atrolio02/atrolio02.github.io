@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anthony Trolio</title>
-<meta name="description" content="Anthony Trolio, solutions engineer in Dallas, Texas. I sell technical products and build the AI tools that help teams sell them.">
+<meta name="description" content="Anthony Trolio, solutions engineer in Dallas, Texas. I sell technical products and build AI tools: a job-matching pipeline, an email assistant, a budget app and more.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;62..125,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -154,7 +154,7 @@ footer { padding: 24px 0 48px; display: flex; justify-content: space-between; ga
 
 <section class="intro grid">
   <h1>I sell technical products and build the <em>AI tools</em> that help teams sell them.</h1>
-  <p class="lede">I'm a solutions engineer in Dallas. I've run discovery, demos and proofs of concept for enterprise security buyers, carried a quota, and spent my nights shipping software: an AI job-matching pipeline, a meal-planning app, and a price tracker anyone can run for free.</p>
+  <p class="lede">I'm a solutions engineer in Dallas. I've run discovery, demos and proofs of concept for enterprise security buyers, carried a quota, and spent my nights shipping software: an AI job-matching pipeline, an email assistant that triages my inboxes, a private budget app with live bank sync, a meal-planning app, and a price tracker anyone can run for free.</p>
   <dl class="facts">
     <div><dt class="eyebrow">Focus</dt><dd>Solutions engineering, GTM automation, AI agents and MCP</dd></div>
     <div><dt class="eyebrow">Builds with</dt><dd>Python, TypeScript, AWS, GitHub Actions, Claude</dd></div>
@@ -162,7 +162,7 @@ footer { padding: 24px 0 48px; display: flex; justify-content: space-between; ga
   </dl>
 </section>
 
-<div class="section-head" id="work"><h2>Selected work</h2><span class="eyebrow">Three projects, 2026</span></div>
+<div class="section-head" id="work"><h2>Selected work</h2><span class="eyebrow">Five projects, 2026</span></div>
 
 <article class="case grid" aria-labelledby="p1">
   <aside class="rail">
@@ -217,7 +217,7 @@ footer { padding: 24px 0 48px; display: flex; justify-content: space-between; ga
   </div>
 </article>
 
-<article class="case grid last" aria-labelledby="p3">
+<article class="case grid" aria-labelledby="p3">
   <aside class="rail">
     <div class="index" aria-hidden="true">03</div>
     <dl>
@@ -241,6 +241,60 @@ footer { padding: 24px 0 48px; display: flex; justify-content: space-between; ga
       <li><span class="n"></span><span class="v">Alert</span><span class="d">email or Discord, with a price chart</span></li>
     </ol>
     <div class="links"><a href="https://github.com/atrolio02/apartment-price-tracker">Code and setup guide</a></div>
+  </div>
+</article>
+
+<article class="case grid" aria-labelledby="p4">
+  <aside class="rail">
+    <div class="index" aria-hidden="true">04</div>
+    <dl>
+      <div><dt class="eyebrow">Type</dt><dd>Productivity tool and MCP server</dd></div>
+      <div><dt class="eyebrow">Role</dt><dd>Designed and built it end to end</dd></div>
+      <div><dt class="eyebrow">Stack</dt><dd>Python / OAuth / IMAP / Microsoft Graph / Tailscale / MCP / CodeQL</dd></div>
+    </dl>
+  </aside>
+  <div class="story">
+    <h3 id="p4">Email Assistant</h3>
+    <p class="pitch">An assistant that sorts every inbox I own each hour and shows me only the emails that need me.</p>
+    <div class="cols">
+      <div><h4>The problem</h4><p>Between personal Gmail, Outlook and a business inbox, the emails that mattered kept getting buried under promotions, receipts and newsletters.</p></div>
+      <div><h4>What I built</h4><p>An app that runs on my own computer. Every hour it sorts each mailbox with my rules, flags what needs me, and puts mail and calendars from every account in one dashboard I can open on my phone. Unsubscribing takes one tap, and a local MCP server lets Claude suggest actions that wait for my approval.</p></div>
+      <div><h4>How I know it's safe</h4><p>Passkey login, an encrypted vault and keys kept in Windows Credential Manager, never in the cloud. 110+ automated tests plus CodeQL, Semgrep, secret scanning and dependency audits run on every change, and new versions install only after every check passes.</p></div>
+    </div>
+    <ol class="steps" style="--n:4" aria-label="How the Email Assistant works">
+      <li><span class="n"></span><span class="v">Hourly</span><span class="d">sorts every connected inbox with my rules</span></li>
+      <li><span class="n"></span><span class="v">Flag</span><span class="d">marks what needs me in each mailbox</span></li>
+      <li><span class="n"></span><span class="v">One view</span><span class="d">mail and calendars from every account</span></li>
+      <li><span class="n"></span><span class="v">Approve</span><span class="d">Claude suggests, I decide</span></li>
+    </ol>
+    <p class="eyebrow">Private repo · walkthrough on request</p>
+  </div>
+</article>
+
+<article class="case grid last" aria-labelledby="p5">
+  <aside class="rail">
+    <div class="index" aria-hidden="true">05</div>
+    <dl>
+      <div><dt class="eyebrow">Type</dt><dd>Personal finance app and MCP connector</dd></div>
+      <div><dt class="eyebrow">Role</dt><dd>Designed and built it end to end</dd></div>
+      <div><dt class="eyebrow">Stack</dt><dd>React / Node.js / Plaid / WebAuthn passkeys / Tailscale / MCP</dd></div>
+    </dl>
+  </aside>
+  <div class="story">
+    <h3 id="p5">Budget Buddy</h3>
+    <p class="pitch">A private budget app that turns live bank data into one number: how much I can spend today.</p>
+    <div class="cols">
+      <div><h4>The problem</h4><p>Most budgeting apps want your bank login stored in their cloud, and a monthly spreadsheet only shows the overspending after it's happened.</p></div>
+      <div><h4>What I built</h4><p>An app that runs only on my own computer. It syncs bank balances and transactions read-only through Plaid and turns them into a daily spending limit, a debt payoff plan, streaks and "Can I afford this?" checks. A custom MCP connector lets Claude run a morning check-in on my numbers.</p></div>
+      <div><h4>How I know it's safe</h4><p>The budget is encrypted with AES-256 before it's saved, and signing in takes a password plus a passkey or security key. Bank access is limited to reading, so nothing can move money, and bank tokens are locked by Windows and swapped weekly. 60+ automated tests and secret scanning run on every change.</p></div>
+    </div>
+    <ol class="steps" style="--n:4" aria-label="How Budget Buddy works">
+      <li><span class="n"></span><span class="v">Sync</span><span class="d">read-only bank data through Plaid</span></li>
+      <li><span class="n"></span><span class="v">Plan</span><span class="d">weekly budget by category, bills and goals</span></li>
+      <li><span class="n"></span><span class="v">Today</span><span class="d">one daily spending limit</span></li>
+      <li><span class="n"></span><span class="v">Check in</span><span class="d">Claude reviews the week through MCP</span></li>
+    </ol>
+    <p class="eyebrow">Private repo · walkthrough on request</p>
   </div>
 </article>
 
@@ -269,7 +323,7 @@ footer { padding: 24px 0 48px; display: flex; justify-content: space-between; ga
 <div class="section-head" id="toolkit"><h2>Toolkit</h2><span class="eyebrow">What I use every week</span></div>
 <section class="toolkit grid" aria-label="Toolkit">
   <div class="group"><h4>AI and automation</h4><p>Claude, OpenAI, Gemini, Copilot, RAG, AI agents, MCP, prompt engineering, Power Automate</p></div>
-  <div class="group"><h4>Engineering</h4><p>Python, SQL, TypeScript, AWS, Snowflake, GitHub Actions, Linux, REST APIs, webhooks</p></div>
+  <div class="group"><h4>Engineering</h4><p>Python, SQL, TypeScript, AWS, Snowflake, GitHub Actions, Linux, REST APIs, webhooks, OAuth, Plaid, passkeys (WebAuthn), Tailscale</p></div>
   <div class="group"><h4>Sales stack</h4><p>Salesforce, Outreach, Salesloft, 6sense, ZoomInfo, Clari, MEDDPICC</p></div>
   <div class="group"><h4>Credentials</h4><p>SnowPro Core, Tanium Certified Operator, CompTIA Cloud Essentials+, General Assembly Data Science</p><p style="margin-top:10px">Texas Christian University<br>Bachelor of Combined Science, <i>emphasis in Mechanical Engineering &amp; Mathematics</i></p></div>
 </section>
